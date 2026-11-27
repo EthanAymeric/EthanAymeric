@@ -31,7 +31,7 @@ Je suis également en train de réaliser de multiples projets, comme un jeu sér
 ***
 ## 💻 Stats
 - **Projets**
-  - 2 projets majeurs
+  - 4 projets majeurs
 - **Tests**
   - Couvre la majorité des éléments du cours
 - **Commits**
